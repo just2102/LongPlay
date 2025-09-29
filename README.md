@@ -1,5 +1,7 @@
 ![thumbnail](./thumbnail.png)
 
+LongPlay was built during the UHI 6, funded by the Uniswap Foundation.
+
 ## Architecture Overview
 
 ![architecture](./architecture.png)
